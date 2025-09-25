@@ -1,0 +1,19 @@
+{
+  "name": "com.charlodev",
+  "version": "1.0.0",
+  "displayName": "CharloDev",
+  "unity": "6000.0",
+  "unityRelease": "49f1",
+  "keywords": [
+    "unity",
+    "utilities",
+    "charlodev"
+  ],
+  "author": {
+    "name": "CharloDev",
+    "email": "charles.a.bestjr@gmail.com",
+    "url": "https://www.charlodev.com"
+  },
+  "type": "tool",
+  "description": "CharloDev Unity Utilities Package."
+}
